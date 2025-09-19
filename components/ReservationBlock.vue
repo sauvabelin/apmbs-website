@@ -77,6 +77,17 @@
               <UInput v-model="state.phone" />
             </UFormGroup>
           </div>
+          <div class="grid lg:grid-cols-3 gap-5 mb-5">
+            <UFormGroup label="Rue" name="street">
+              <UInput v-model="state.street" />
+            </UFormGroup>
+            <UFormGroup label="NPA" name="npa">
+              <UInput v-model="state.npa" />
+            </UFormGroup>
+            <UFormGroup label="Localité" name="city">
+              <UInput v-model="state.city" />
+            </UFormGroup>
+          </div>
           <UFormGroup label="Unité" name="unit" class="mb-5">
             <UInput v-model="state.unit" />
           </UFormGroup>
@@ -306,6 +317,9 @@ const schema = z.object({
   description: z.string({
     message: "Veuillez entrer une description de votre activité",
   }),
+  street: z.string({ message: "Veuillez entrer votre adresse" }),
+  npa: z.string({ message: "Veuillez entrer votre code postal" }),
+  city: z.string({ message: "Veuillez entrer votre ville" }),
 });
 
 const validated = reactive({
@@ -322,6 +336,9 @@ const state = reactive({
   unit: undefined,
   description: undefined,
   timePeriod: 0,
+  street: undefined,
+  npa: undefined,
+  city: undefined,
 });
 
 async function onSubmit(event: FormSubmitEvent<z.infer<typeof schema>>) {
@@ -410,6 +427,9 @@ async function onSend() {
   state.description = undefined;
   range.value.start = null;
   range.value.end = null;
+  state.street = undefined;
+  state.npa = undefined;
+  state.city = undefined;
 
   alert("Votre demande de réservation a bien été envoyée");
 }
