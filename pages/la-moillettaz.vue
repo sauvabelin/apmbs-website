@@ -28,7 +28,7 @@ const pictures = ref([
 </script>
 
 <template>
-  <div class="mx-auto lg:py-10 container">
+  <div class="mx-auto lg:py-5 lg:pr-5 container">
     <img
       src="/moillettaz/banner.webp"
       alt="La Moillettaz"

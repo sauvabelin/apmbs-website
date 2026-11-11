@@ -22,7 +22,7 @@ const pictures = ref([
 </script>
 
 <template>
-  <div class="mx-auto lg:py-10 container">
+  <div class="mx-auto lg:py-5 lg:pr-5 container">
     <img
       src="/valmont/banner.webp"
       alt="Photo du Pavillon"
@@ -206,6 +206,11 @@ const pictures = ref([
         </div>
       </div>
     </div>
-    <ReservationExternal href="https://apmbs.sauvabelin.ch/valmont" />
+    <Suspense>
+      <ReservationBlock id="3" />
+      <template #fallback>
+        <ReservationLoader />
+      </template>
+    </Suspense>
   </div>
 </template>

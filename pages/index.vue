@@ -11,7 +11,7 @@ onMounted(() => {
   if (visited) {
     const lastVisit = new Date(visited);
     const now = new Date();
-    if (now.getTime() - lastVisit.getTime() < 1000 * 60 * 60 * 24) {
+    if (now.getTime() - lastVisit.getTime() < 1000 * 60 * 60 * 24 * 10) {
       return;
     }
   }
@@ -54,10 +54,10 @@ onMounted(() => {
         />
       </div>
     </UModal>
-    <div class="grid grid-cols-1 lg:grid-cols-4 lg:h-screen lg:p-0.5">
-      <div class="flex flex-col lg:h-full">
+    <div class="grid grid-cols-1 lg:grid-cols-4 lg:h-screen gap-3 lg:gap-2 p-3 lg:py-5 lg:pr-5">
+      <div class="flex flex-col lg:h-full gap-3 lg:gap-2">
         <div
-          class="flex-1 flex flex-col justify-center bg-slate-200 dark:lg:bg-slate-800 dark:bg-transparent p-10 lg:mb-0.5"
+          class="flex-1 flex flex-col justify-center rounded-lg bg-slate-200 dark:lg:bg-slate-800 dark:bg-transparent p-10 lg:mb-0.5"
         >
           <h4
             class="font-subtitle text-2xl text-center text-slate-800 dark:text-slate-300"
@@ -79,7 +79,7 @@ onMounted(() => {
           </p>
         </div>
         <div
-          class="flex-1 flex flex-col justify-center bg-blue-300 dark:lg:bg-slate-700 dark:bg-transparent p-10"
+          class="flex-1 flex flex-col rounded-lg justify-center bg-blue-300 dark:lg:bg-slate-700 dark:bg-transparent p-10"
         >
           <h1 class="font-title text-white text-4xl text-center pb-5">
             Nous Rejoindre

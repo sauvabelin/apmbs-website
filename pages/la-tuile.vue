@@ -23,7 +23,7 @@ const pictures = ref([
 </script>
 
 <template>
-  <div class="mx-auto lg:py-10 container">
+  <div class="mx-auto lg:py-5 lg:pr-5 container">
     <img
       src="/tuile/banner.webp"
       alt="La Tuile"
@@ -222,6 +222,11 @@ const pictures = ref([
       </div>
     </div>
 
-    <ReservationExternal href="https://apmbs.sauvabelin.ch/la-tuile" />
+    <Suspense>
+      <ReservationBlock id="2" />
+      <template #fallback>
+        <ReservationLoader />
+      </template>
+    </Suspense>
   </div>
 </template>

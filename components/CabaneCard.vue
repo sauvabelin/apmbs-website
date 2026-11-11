@@ -5,7 +5,7 @@ defineProps(["subtitle", "title", "image", "href", "icon"]);
 <template>
   <NuxtLink
     :to="href"
-    class="block h-96 lg:h-auto aspect-square relative group overflow-hidden cursor-pointer lg:ml-0.5"
+    class="block h-96 lg:h-auto aspect-square rounded-lg relative group overflow-hidden cursor-pointer lg:ml-0.5"
   >
     <img
       :src="image"
