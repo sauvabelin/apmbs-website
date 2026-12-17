@@ -227,7 +227,6 @@ const calendarLoading = ref(false);
 const previousPages = ref<{ month: number; year: number } | null>(null);
 
 function onPageChange(pages: Array<{ month: number; year: number }>) {
-  console.log(previousPages.value, pages);
   if (!previousPages.value) {
     previousPages.value = pages[0];
   } else if (

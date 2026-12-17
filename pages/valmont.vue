@@ -44,7 +44,9 @@ const pictures = ref([
         tout le nécessaire pour des séances de troupes ou autre activités avec
         notamment une cuisine et une grande salle chauffée de 50 places assises.
         <br />
-        <span class="font-bold block mt-5">Location possible hors scouts</span>
+        <span class="font-bold block mt-5"
+          >Réservations uniquement pour les groupes scouts.</span
+        >
       </p>
     </div>
     <div class="grid grid-cols-4 lg:py-10 gap-10">
